@@ -26,7 +26,7 @@ This type of product is so popular for people who want to lose the weight. Acety
  
 Above is 5 best weight loss pills for women with basic information which bases on the customer’s feedback. 
 
-If you want to buy them, please refer to the article [https://healthlifenow.info/best-diet-pills-for-men-women/](https://healthlifenow.info/best-diet-pills-for-men-women/). 
+If you want to buy them, please refer to the article **[https://healthlifenow.info/best-diet-pills-for-men-women/](https://healthlifenow.info/best-diet-pills-for-men-women/)**. 
 
 ## How to choose the most proper and best diet pills for women?
 Women who stop breastfeeding when choosing to buy medications, take note of ingredients, do not rush to believe in the "fast weight loss," "fast weight loss in a week" wordings. Many diet pills are containing "toxic" side effects(Read more [8 Immeasurable Weight Loss Pills Side Effects That You Should Know](https://steemit.com/weight/@tiffanydoan/8-immeasurable-weight-loss-pills-side-effects-that-you-should-know)). For example, in 2009, the US Food and Drug Administration (FDA) published a list of 72 weight-loss pills containing many of the toxic ingredients that affect people's health. Therefore, before buying products, we need to study the ingredients thoroughly, it is best to choose products with clinical ingredients that have been clinically proven with safety for the user as in [https://sites.google.com/site/slimmingtabletthatworkfast/](https://sites.google.com/site/slimmingtabletthatworkfast/)
